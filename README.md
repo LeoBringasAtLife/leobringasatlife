@@ -30,9 +30,6 @@ Desarrollo proyectos que abarcan desde aplicaciones web y herramientas de escrit
 | [Google-Translate](https://github.com/LeoBringasAtLife/Google-Translate) | Traductor de texto entre distintos idiomas. | JavaScript |
 | [red-neuronal-basica-tensorflow](https://github.com/LeoBringasAtLife/red-neuronal-basica-tensorflow) | Experimentación con redes neuronales y TensorFlow. | Python · TensorFlow |
 
----
-
 <div align="center">
   <h3>¡Gracias por ver este README!</h3>
-  <p hidden>Leonardo Bringas</p>
 </div>
