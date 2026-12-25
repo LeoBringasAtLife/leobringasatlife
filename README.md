@@ -1,6 +1,5 @@
 <div align="center">
   <h1>
-    <img src="src/me.jpeg" alt="Foto de Leonardo Bringas" width="56" align="absmiddle" style="border-radius: 50%">
     ¡Hola! Soy Leonardo Bringas
   </h1>
   <p>Estudiante de Lic. en Informática (LI) – Desarrollador de Software – Tecnología de Código Abierto</p>
