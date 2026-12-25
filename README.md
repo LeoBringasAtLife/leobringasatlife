@@ -1,22 +1,15 @@
-<table align="center" style="margin: 67px auto; border: none;">
-  <tr>
-    <td style="vertical-align: middle; text-align: center; padding: 0 16px 0 0; border: none;">
-      <h1 style="margin: 0; padding: 0; border-bottom: none; line-height: 1.2;">¡Hola! Soy Leonardo Bringas</h1>
-      <p style="margin: 6px 0 0 0; padding: 0; line-height: 1.4;">
-      Estudiante de Lic. en Informática (LI) – Desarrollador de Software – Tecnología de Código Abierto</p>
-    </td>
-      <td style="vertical-align: middle; text-align: center; padding: 0; border: none; min-width: 72px;">
-      <img src="src/me.jpeg" alt="Foto de Leonardo Bringas" width="72" height="72" style="width: 72px; height: 72px; min-width: 72px; min-height: 72px; max-width: none; border-radius: 50%; object-fit: cover; display: block;">
-    </td>
-
-  </tr>
-</table>
+<div align="center">
+  <h1>
+    <img src="src/me.jpeg" alt="Foto de Leonardo Bringas" width="56" height="56" style="border-radius: 50%; object-fit: cover; vertical-align: middle; margin: 10px;">
+    ¡Hola! Soy Leonardo Bringas
+  <p style="font-size: 1.110rem;">Estudiante de Lic. en Informática (LI) – Desarrollador de Software – Tecnología de Código Abierto</p>
+  </h1>
+</div>
 
 Mi trabajo con la informática parte de una pregunta: **¿cómo funciona esto por dentro?** Me interesa ir más allá de utilizar herramientas: entender sus mecanismos, explorar sus posibilidades y descubrir cómo se pueden combinar para construir soluciones.
 
 Desarrollo proyectos que abarcan desde aplicaciones web y herramientas de escritorio hasta automatización. Actualmente también investigo las posibilidades de la inteligencia artificial (IA), los agentes y el software multiplataforma, trabajando con tecnologías de distintos ecosistemas.
 
----
 ### Tecnologías
 
 | Categoría | Tecnologías |
@@ -42,5 +35,5 @@ Desarrollo proyectos que abarcan desde aplicaciones web y herramientas de escrit
 
 <div align="center">
   <h3>¡Gracias por ver este README!</h3>
-  <p hidden>Leonardo Brinas</p>
+  <p hidden>Leonardo Bringas</p>
 </div>
