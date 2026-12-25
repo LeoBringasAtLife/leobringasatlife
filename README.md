@@ -1,9 +1,9 @@
 <div align="center">
   <h1>
-    <img src="src/me.jpeg" alt="Foto de Leonardo Bringas" width="56" height="56" style="border-radius: 50%; object-fit: cover; vertical-align: middle; margin: 10px;">
+    <img src="src/me.jpeg" alt="Foto de Leonardo Bringas" width="56" align="absmiddle" style="border-radius: 50%">
     ¡Hola! Soy Leonardo Bringas
-  <p style="font-size: 1.110rem;">Estudiante de Lic. en Informática (LI) – Desarrollador de Software – Tecnología de Código Abierto</p>
   </h1>
+  <p>Estudiante de Lic. en Informática (LI) – Desarrollador de Software – Tecnología de Código Abierto</p>
 </div>
 
 Mi trabajo con la informática parte de una pregunta: **¿cómo funciona esto por dentro?** Me interesa ir más allá de utilizar herramientas: entender sus mecanismos, explorar sus posibilidades y descubrir cómo se pueden combinar para construir soluciones.
