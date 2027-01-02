@@ -2,7 +2,7 @@
   <h1>
     ¡Hola! Soy Leonardo Bringas
   </h1>
-  <p>Estudiante de Lic. en Informática (LI) – Desarrollador de Software – Tecnología de Código Abierto</p>
+  <p>Estudiante de Lic. en Informática (LI) – Desarrollador de Software</p>
 </div>
 
 Mi trabajo con la informática parte de una pregunta: **¿cómo funciona esto por dentro?** Me interesa ir más allá de utilizar herramientas: entender sus mecanismos, explorar sus posibilidades y descubrir cómo se pueden combinar para construir soluciones.
